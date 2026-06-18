@@ -5,10 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EstoqueFarma — Inventário e Validade</title>
 <meta name="description" content="Inventário e controle de validade com leitor de código de barras (GS1/ANVISA).">
-<link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0A5C3A">
-<link rel="icon" href="favicon-64.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADtklEQVR4nO3dP24TQRiH4XXkKnFyIgSIfxJInIECKAgSNNBwBWigoIJrUCBRcKUEalO4AAV+icnEM7uzzyMqEuzN7JsvnvWiLI7ePBzgX5br9br1MTBSe60PgPESB5E4iMRBtBy8HiUwOYjEQSQOouXgRQeByUFkt0JkchCJg0gcROIgEgeR3QqRi2BEfqwQiYNIHETiILJbITI5iMRBJA4icRC5Qkpkt0K0bH0AtZ28/XLpf3v0+sEVHsn4LQ5f3W99DJWUZHHGTCqZywvSKyzjyh9ttGYRxy7O5Rz66D+O3Z3F7vuwWynT9ep1PjlO3u32m3vXj9+Wi2Dlul3AzicHJcRBJA4iu5Vi/S6gyUEkDqJlv0Oxko4X0OQgEgfRcvArNQr1u4AmB5E4iMRBJA4icRB5b6VYvwtochCJg8htguW6XUCTg0gcRHYrxfpdQJODSBxE4iASB5E4iNwJVqzfBVysXtxtfQzD6fuvrQ9hdA5f3mt9CK3jkMWFGlbS8jWHMrbRcJWaxaGM7bVaqzZxKON/NVkx761MR/Uz1WBynH4wNi6j/rq5CEYkDiK3CU5L1ZNlchDZrUxK3ZNlchCJg0gcROIgEgeR3cqk1D1ZLoJNi4tgjIM4iMRBJA6iZb//66JDlU+WyUHUII7V8zv1n7QD9dfN5CASxzQ0Gbd7w7Cu/2f1/Hb9L3XiGpymvRZPOgzrYXWsj22tjm83OUeLg2e3Gn7ZPz5+a/js49f2W6hxHBsS+dsYJuso4tidCtmN4SzuiN0KkTiI3AlWrN8FNDmI3CZYrtsFNDmIxEEkDiK7lWL9LqDJQSQOInEQiYNIHER+30qxfhfQ5CASB5E4iMRBJA4i760U63cBTQ4icRC5TbBctwtochCJg8hupVi/C2hyEImDqPM4Vk9vTvrx2+o8DkqI4/L6HhvDHO4EWz258ePT9508dO9LN4vJsXpyYxKPOTaLg8fXWx9DJVc1P+aQxcZifzZxbPwsSORgNllszC4OtjeL1xxcjvdWiEwOomXrAzjPz8+/XzwePD77YvD8j174mX/+5Z82n3D+Ry98lpLHGQ+Tg2hCtwmef5zbfxUXfmadJ5rAspscRNPZrRgc1ZkcROIgEgeROIjEQWS30uiJprDsLoK1eqIJLLsfK0TiIBIHkTiIFvuPrrU+BkbK5CASB5E4iMRBNKErpNQ2nfdWqM6PFSJxEImDSBxE4iCyWyEyOYhcBCMyOYjEQSQOIrsVIpODSBxE4iASB5E4iH4B87Fs/5/+ILMAAAAASUVORK5CYII=">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -129,9 +128,23 @@ nav .wrap{display:flex}
 nav button{flex:1;background:none;border-radius:0;padding:10px 0 12px;color:var(--ink-2);font-size:.72rem;display:flex;flex-direction:column;align-items:center;gap:3px}
 nav button svg{width:22px;height:22px}
 nav button.on{color:var(--verde)}
-.toast{position:fixed;bottom:96px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:.82rem;opacity:0;transition:.25s;pointer-events:none;z-index:200;white-space:nowrap;max-width:90vw}
+.toast{position:fixed;bottom:96px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:.82rem;opacity:0;transition:.25s;pointer-events:none;z-index:300;white-space:nowrap;max-width:90vw}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
+
+/* ---- Teclado na tela (para leitor Bluetooth pareado) ---- */
+.btn-teclado{width:100%;background:var(--azul-claro);color:var(--azul);border:1px solid var(--linha);border-radius:10px;padding:11px;font-weight:600;font-size:.85rem;margin-bottom:14px;cursor:pointer}
+.btn-teclado.on{background:var(--azul);color:#fff;border-color:var(--azul)}
+.tecladoTela{position:fixed;left:0;right:0;bottom:0;z-index:250;background:#E8ECEA;border-top:1px solid #C4CEC8;padding:6px 5px calc(7px + env(safe-area-inset-bottom));display:none;box-shadow:0 -5px 22px rgba(0,0,0,.20)}
+.tecladoTela.aberto{display:block}
+.tecladoTela .wrapk{max-width:560px;margin:0 auto}
+.tecladoTopo{display:flex;justify-content:space-between;align-items:center;padding:2px 6px 7px;font-size:.72rem;color:var(--ink-2);font-weight:700}
+.tecladoLinha{display:flex;gap:5px;margin-bottom:5px}
+.tk{flex:1;min-width:0;background:#fff;border:1px solid #C4CEC8;border-radius:7px;padding:12px 0;font-size:1rem;font-weight:600;color:var(--ink);box-shadow:0 1px 0 rgba(0,0,0,.13);cursor:pointer;-webkit-user-select:none;user-select:none}
+.tk:active{background:#D5DDD8}
+.tk-acao{flex:1.4;background:#CCD6D0}
+.tk-sp{flex:4}
+.tk-done{flex:2.4;background:var(--verde);color:#fff;border-color:var(--verde)}
 </style>
 </head>
 <body>
@@ -197,6 +210,7 @@ nav button.on{color:var(--verde)}
   <div class="folha">
     <h2 id="modalTitulo">Novo item</h2>
     <div class="gs1info" id="gs1info"></div>
+    <button class="btn-teclado" id="btnTeclado" type="button">⌨ Teclado na tela — para digitar com o leitor pareado</button>
     <div class="campo"><label>Produto</label><input id="fNome" placeholder="Nome do medicamento / apresentação"></div>
     <div class="campo"><label>Localização</label><input id="fLocal" list="datalistLocais" placeholder="Prateleira, geladeira, gaveta…"></div>
     <div class="campo"><label>GTIN / EAN</label><input id="fGtin" class="mono" inputmode="numeric"></div>
@@ -213,6 +227,8 @@ nav button.on{color:var(--verde)}
     </div>
   </div>
 </div>
+
+<div class="tecladoTela" id="tecladoTela"></div>
 
 <nav><div class="wrap">
   <button id="navCap" class="on" aria-label="Capturar">
@@ -551,10 +567,102 @@ function toast(msg){ const t=document.getElementById("toast"); t.textContent=msg
   render(); renderFeed(); setTimeout(focarLeitura,200);
 })();
 
-/* ===== PWA: cache offline (ignorado ao abrir o arquivo direto via file://) ===== */
-if("serviceWorker" in navigator && location.protocol.startsWith("http")){
-  window.addEventListener("load", ()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
-}
+/* ===== Teclado na tela (para digitar com leitor Bluetooth pareado) ===== */
+(function(){
+  const painel = document.getElementById("tecladoTela");
+  const btn = document.getElementById("btnTeclado");
+  const ids = ["fNome","fGtin","fLote","fReg","fQtd"];
+  const campos = ids.map(id=>document.getElementById(id));
+  const modos = {fNome:"text", fGtin:"numeric", fLote:"text", fReg:"numeric", fQtd:"numeric"};
+  const nomes = {fNome:"Produto", fGtin:"GTIN", fLote:"Lote", fReg:"Registro ANVISA", fQtd:"Quantidade"};
+  let ativo = null, maiusc = true, aberto = false;
+
+  campos.forEach(el=>{ if(el) el.addEventListener("focus", ()=>{
+    ativo = el; atualizaTopo();
+    if(aberto) setTimeout(()=>el.scrollIntoView({block:"center", behavior:"smooth"}), 60);
+  }); });
+
+  function atualizaTopo(){
+    const r = document.getElementById("tkLabel");
+    if(r) r.textContent = ativo ? ("Editando: " + (nomes[ativo.id]||"")) : "Toque em um campo acima";
+  }
+
+  function mostrar(){
+    aberto = true; painel.classList.add("aberto");
+    const f = document.querySelector(".folha"); if(f) f.style.paddingBottom = "300px";
+    btn.textContent = "⌨ Ocultar teclado"; btn.classList.add("on");
+    campos.forEach(el=>{ if(el) el.inputMode = "none"; });
+    if(!ativo) ativo = document.getElementById("fLote") || campos[0];
+    desenhar();
+    if(ativo){ ativo.focus(); setTimeout(()=>ativo.scrollIntoView({block:"center", behavior:"smooth"}), 60); }
+  }
+  function ocultar(){
+    aberto = false; painel.classList.remove("aberto");
+    const f = document.querySelector(".folha"); if(f) f.style.paddingBottom = "";
+    btn.textContent = "⌨ Teclado na tela — para digitar com o leitor pareado"; btn.classList.remove("on");
+    campos.forEach(el=>{ if(el) el.inputMode = modos[el.id] || "text"; });
+  }
+  btn.addEventListener("click", ()=> aberto ? ocultar() : mostrar());
+
+  // toque nas teclas não pode tirar o foco do campo (mantém o cursor)
+  painel.addEventListener("pointerdown", e=>{ if(e.target.closest(".tk")) e.preventDefault(); });
+  painel.addEventListener("click", e=>{
+    const t = e.target.closest(".tk"); if(!t) return;
+    if(t.dataset.k != null) inserir(t.dataset.k);
+    else if(t.dataset.act === "bs") apagar();
+    else if(t.dataset.act === "sp") inserir(" ");
+    else if(t.dataset.act === "shift"){ maiusc = !maiusc; desenhar(); }
+    else if(t.dataset.act === "done") ocultar();
+  });
+
+  function inserir(ch){
+    const el = ativo; if(!el) return;
+    let c = ch;
+    if(ch.length===1 && /[a-zç]/i.test(ch)) c = maiusc ? ch.toUpperCase() : ch.toLowerCase();
+    if(el.type === "number"){ el.value = (el.value||"") + c; el.focus(); return; }
+    const s = el.selectionStart, en = el.selectionEnd;
+    if(s == null){ el.value = (el.value||"") + c; el.focus(); return; }
+    el.value = el.value.slice(0,s) + c + el.value.slice(en);
+    const p = s + c.length; try{ el.setSelectionRange(p,p); }catch(_){}
+    el.focus();
+  }
+  function apagar(){
+    const el = ativo; if(!el) return;
+    if(el.type === "number"){ el.value = (el.value||"").slice(0,-1); el.focus(); return; }
+    const s = el.selectionStart, en = el.selectionEnd;
+    if(s == null){ el.value = el.value.slice(0,-1); el.focus(); return; }
+    if(s !== en){ el.value = el.value.slice(0,s) + el.value.slice(en); try{ el.setSelectionRange(s,s); }catch(_){}}
+    else if(s > 0){ el.value = el.value.slice(0,s-1) + el.value.slice(en); try{ el.setSelectionRange(s-1,s-1); }catch(_){}}
+    el.focus();
+  }
+
+  const linhas = ["1234567890","qwertyuiop","asdfghjklç","zxcvbnm"];
+  function desenhar(){
+    let h = '<div class="wrapk">';
+    h += '<div class="tecladoTopo"><span id="tkLabel"></span><span>'+(maiusc?"MAIÚSCULAS":"minúsculas")+'</span></div>';
+    linhas.forEach((ln,i)=>{
+      h += '<div class="tecladoLinha">';
+      if(i===3) h += '<button class="tk tk-acao" data-act="shift">⇧</button>';
+      for(const ch of ln){ const v = maiusc?ch.toUpperCase():ch.toLowerCase(); h += '<button class="tk" data-k="'+ch+'">'+v+'</button>'; }
+      if(i===3) h += '<button class="tk tk-acao" data-act="bs">⌫</button>';
+      h += '</div>';
+    });
+    h += '<div class="tecladoLinha">';
+    ["-","/","."].forEach(s=> h += '<button class="tk" data-k="'+s+'">'+s+'</button>');
+    h += '<button class="tk tk-sp" data-act="sp">espaço</button>';
+    h += '<button class="tk tk-done" data-act="done">✓ Pronto</button>';
+    h += '</div></div>';
+    painel.innerHTML = h;
+    atualizaTopo();
+  }
+
+  // fechar o teclado quando o modal é fechado/salvo
+  ["btnCancelar","btnSalvar","btnExcluir"].forEach(id=>{ const b = document.getElementById(id); if(b) b.addEventListener("click", ocultar); });
+  const veuEl = document.getElementById("veu"); if(veuEl) veuEl.addEventListener("click", e=>{ if(e.target.id==="veu") ocultar(); });
+  // reiniciar (teclado fechado) ao abrir o modal
+  if(typeof abrirModal === "function"){ const o = abrirModal; abrirModal = function(){ ocultar(); ativo = null; return o.apply(this, arguments); }; }
+})();
+
 </script>
 </body>
 </html>
